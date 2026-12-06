@@ -1,0 +1,42 @@
+{
+  "name": "finora",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FINORA \u2013 Your Money, Your Plans. Personal finance planner with a daily budget rollover calendar.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:db": "vitest run tests/db",
+    "test:e2e": "playwright test",
+    "build:artifact": "tsc --noEmit && vite build --mode artifact"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "5.3.0",
+    "@fontsource/manrope": "5.3.1",
+    "@supabase/supabase-js": "2.120.0",
+    "lucide-react": "0.460.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vite-plugin-pwa": "2.0.0",
+    "vitest": "4.1.12",
+    "jsdom": "27.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
